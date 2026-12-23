@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect } from 'react';
 import { useGameStore } from './store/gameStore';
 import { useNavStore, type Screen } from './store/navStore';
 import { useSettingsStore } from './store/settingsStore';
+import { ScreenAnalytics } from './ui/components/ScreenAnalytics';
 import { UpdateToast } from './ui/components/UpdateToast';
 import { Home } from './ui/screens/Home';
 
@@ -36,6 +37,7 @@ export function App() {
         <CurrentScreen inGame={inGame} screen={screen} />
       </Suspense>
       <UpdateToast />
+      <ScreenAnalytics />
     </>
   );
 }

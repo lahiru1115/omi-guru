@@ -525,6 +525,8 @@ when team 0 wins that round (a 4–4 tie is not a success).
 - iOS: `apple-touch-icon` (180×180), `apple-mobile-web-app-capable`, `apple-mobile-web-app-status-bar-style`,
   `viewport-fit=cover`.
 - When an update is ready, show a small toast "අලුත් version එකක් තියෙනවා. Refresh කරන්න." / "A new version is available. Refresh."
+- Analytics: Vercel Web Analytics counts one anonymous page view per screen (`/`, `/lessons`, `/lesson/<id>`,
+  `/game/real`, `/game/practice`, …). No names, scores or settings are sent. It is off in development and on localhost.
 
 ---
 
