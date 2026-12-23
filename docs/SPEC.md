@@ -522,6 +522,8 @@ when team 0 wins that round (a 4–4 tie is not a success).
   theme colour = the table green, icons 192/512 (maskable) generated from one original SVG logo.
 - SEO: page title "Omi Guru · ඕමි ගුරු | Learn Omi (Oomi / Oombi), the Sri Lankan card game". Put a meta
   description and keywords that include **Omi, Oomi, Oombi, ඕමි, Sri Lankan card game, learn Omi**.
+- Link previews: Open Graph and Twitter card tags in `index.html` reuse that title and description, with
+  `/omi-guru-social-preview.png` (1280×640) as an absolute URL. The image is not precached.
 - iOS: `apple-touch-icon` (180×180), `apple-mobile-web-app-capable`, `apple-mobile-web-app-status-bar-style`,
   `viewport-fit=cover`.
 - When an update is ready, show a small toast "අලුත් version එකක් තියෙනවා. Refresh කරන්න." / "A new version is available. Refresh."

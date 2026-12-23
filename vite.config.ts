@@ -41,6 +41,8 @@ export default defineConfig({
       workbox: {
         // Precache everything, including the self-hosted Sinhala font, so the app works offline.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,woff,webmanifest}'],
+        // Only link previews use this image, so players don't need to download it.
+        globIgnores: ['**/node_modules/**/*', 'omi-guru-social-preview.png'],
         cleanupOutdatedCaches: true,
         // Take control of the page as soon as the service worker activates, so the first visit is
         // already offline-ready and Refresh in the update toast reloads straight into the new version.
