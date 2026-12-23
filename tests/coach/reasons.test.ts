@@ -34,7 +34,7 @@ describe('coach texts (SPEC §5.2–§5.5)', () => {
     const ruff = reasonMessage('RUFF', view, '7S');
     expect(ruff).toEqual({ key: 'reason.RUFF', params: { suit: 'H' } });
     expect(coachText('en', ruff)).toBe('You have no Hearts. Play a trump to win the trick.');
-    expect(coachText('si', ruff)).toBe('ඔයා ළඟ හාත නෑ. හුරුවෙන් ගහලා අත දිනන්න.');
+    expect(coachText('si', ruff)).toBe('ඔයා ළඟ හාරත නෑ. තුරුම්පුවෙන් ගහලා අත දිනන්න.');
 
     const cash = reasonMessage('CASH_MASTER', viewFrom({ hand: 'AH 7H' }), 'AH');
     expect(coachText('en', cash)).toBe(

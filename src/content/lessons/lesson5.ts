@@ -1,4 +1,4 @@
-// Lesson 5: හුරුව තෝරන හැටි (SPEC §6.2). Choosing trumps from the first 4 cards.
+// Lesson 5: තුරුම්පු තෝරන හැටි (SPEC §6.2). Choosing trumps from the first 4 cards.
 // Three chooseTrump exercises, each with its own deal. The expected suit is the coach's trump hint
 // (SPEC §4.2 / §5.5), which a content test checks.
 import { fillPreset } from './presets';

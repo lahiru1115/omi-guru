@@ -52,15 +52,15 @@ The app never lets you play an illegal card.
 
 | English        | සිංහල             | Note                                               |
 | -------------- | ---------------- | -------------------------------------------------- |
-| Spades [S]     | ඉස්කෝප්පු           |                                                    |
-| Hearts [H]     | හාත              |                                                    |
-| Diamonds [D]   | දියමන්ති            |                                                    |
-| Clubs [C]      | කලාවර            |                                                    |
-| Ace            | ආසය (A)          |                                                    |
+| Spades [S]     | ඉස්කෝප්ප           |                                                    |
+| Hearts [H]     | හාරත             |                                                    |
+| Diamonds [D]   | රුවිත              |                                                    |
+| Clubs [C]      | කලාබර            |                                                    |
+| Ace            | ආසියා (A)         |                                                    |
 | King           | රජා (K)          |                                                    |
 | Queen          | රැජින (Q)         |                                                    |
 | Jack           | ජැක් (J)          |                                                    |
-| Trumps         | හුරුව              | හුරුවෙන් ගහනවා = to trump                             |
+| Trumps         | තුරුම්පු             | තුරුම්පුවෙන් ගහනවා = to trump                           |
 | Trick          | අත               | අත් 5ක් = 5 tricks. Your cards are ඔයාගේ කාඩ්, not අත |
 | All 8 tricks   | කැපෝති            |                                                    |
 | Suit           | පාට              |                                                    |

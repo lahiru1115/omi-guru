@@ -40,7 +40,7 @@ Lessons and Practice together are the **Learning mode (ඉගෙනුම් ම
 1. The first dealer of a game is chosen at random (seeded).
 2. The dealer shuffles. The deal starts with `next(dealer)` and gives a **block of 4 cards** to each player.
 3. The **trump chooser = `next(dealer)`** (the player to the dealer's right). They look at their 4 cards and
-   announce the trump suit (හුරුව). Nobody else may help.
+   announce the trump suit (තුරුම්පු). Nobody else may help.
 4. The dealer then deals a **second block of 4 cards** to each player. Everyone now has 8 cards.
 
 ### 2.3 Playing tricks
@@ -274,25 +274,25 @@ played card is equivalent to the best card, **OK** if it's legal and has no dete
 | `PARTNER_WINNING` | ඔයාගේ partner දැනටමත් මේ අත දිනනවා. පොඩිම කාඩ් එක දාලා ලොකු කාඩ් ඉතුරු කරගන්න. | Your partner is already winning this trick. Play your lowest card and save your high cards. |
 | `WIN_CHEAPLY` | {card} එකෙන් මේ අත දිනන්න පුළුවන්. දිනන්න පුළුවන් පොඩිම කාඩ් එක ඒකයි. | {card} wins this trick. It's the lowest card that can win. |
 | `CASH_MASTER` | {card} තමයි දැන් {suit} පාටේ ඉතුරු වෙලා තියෙන ලොකුම කාඩ් එක. ඒකෙන් අත ගන්න. | {card} is now the highest {suit} card left. Use it to take the trick. |
-| `DRAW_TRUMPS` | ඔයා ළඟ හුරු කාඩ් ගොඩක් තියෙනවා. හුරු දාලා විරුද්ධ කණ්ඩායමේ හුරු ඉවර කරන්න. | You have many trumps. Lead trumps to clear out the opponents' trumps. |
-| `RUFF` | ඔයා ළඟ {suit} නෑ. හුරුවෙන් ගහලා අත දිනන්න. | You have no {suit}. Play a trump to win the trick. |
-| `OVERRUFF` | විරුද්ධ කණ්ඩායම හුරුවෙන් ගහලා. ඊට වඩා ලොකු හුරුවකින් ගහන්න. | An opponent has trumped. Beat it with a higher trump. |
+| `DRAW_TRUMPS` | ඔයා ළඟ තුරුම්පු කාඩ් ගොඩක් තියෙනවා. තුරුම්පු දාලා විරුද්ධ කණ්ඩායමේ තුරුම්පු ඉවර කරන්න. | You have many trumps. Lead trumps to clear out the opponents' trumps. |
+| `RUFF` | ඔයා ළඟ {suit} නෑ. තුරුම්පුවෙන් ගහලා අත දිනන්න. | You have no {suit}. Play a trump to win the trick. |
+| `OVERRUFF` | විරුද්ධ කණ්ඩායම තුරුම්පුවෙන් ගහලා. ඊට වඩා ලොකු තුරුම්පුවකින් ගහන්න. | An opponent has trumped. Beat it with a higher trump. |
 | `DISCARD_LOW` | මේ අත දිනන්න බෑ. වටිනාකම අඩුම කාඩ් එක දාන්න. | You can't win this trick. Throw away your least useful card. |
 | `SECOND_HAND_LOW` | ඔයාට පස්සේ තව දෙන්නෙක් කාඩ් දාන්න ඉන්නවා. දැන්ම ලොකු කාඩ් එකක් දාන්න එපා. | Two players still play after you. Don't spend a high card yet. |
-| `LEAD_PARTNER_VOID` | ඔයාගේ partner ළඟ {suit} නෑ. {suit} දැම්මොත් එයාට හුරුවෙන් ගහන්න පුළුවන්. | Your partner has no {suit}. If you lead {suit}, they can trump it. |
+| `LEAD_PARTNER_VOID` | ඔයාගේ partner ළඟ {suit} නෑ. {suit} දැම්මොත් එයාට තුරුම්පුවෙන් ගහන්න පුළුවන්. | Your partner has no {suit}. If you lead {suit}, they can trump it. |
 | `LEAD_LONG_SUIT` | ඔයා ළඟ වැඩිපුරම තියෙන පාටේ පොඩි කාඩ් එකක් දාන්න. | Lead a low card from your longest suit. |
-| `SAVE_TRUMP` | හුරු කාඩ් අගට තියාගන්න. ඒවා වැඩිපුරම වටින්නේ පස්සේ. | Keep your trumps for later, when they matter more. |
-| `AVOID_OPPONENT_RUFF` | විරුද්ධ කණ්ඩායමේ කෙනෙක් ළඟ {suit} නෑ. ඒ පාට දැම්මොත් එයා හුරුවෙන් ගහයි. | An opponent has no {suit}. If you lead it, they'll trump it. |
+| `SAVE_TRUMP` | තුරුම්පු කාඩ් අගට තියාගන්න. ඒවා වැඩිපුරම වටින්නේ පස්සේ. | Keep your trumps for later, when they matter more. |
+| `AVOID_OPPONENT_RUFF` | විරුද්ධ කණ්ඩායමේ කෙනෙක් ළඟ {suit} නෑ. ඒ පාට දැම්මොත් එයා තුරුම්පුවෙන් ගහයි. | An opponent has no {suit}. If you lead it, they'll trump it. |
 
 ### 5.3 Mistake codes (played-card review)
 
 | Code | සිංහල | English |
 |---|---|---|
 | `OVERTOOK_PARTNER` | ඔයාගේ partner දැනටමත් දිනාගෙන ආවේ. ඊට උඩින් ලොකු කාඩ් එකක් දාලා ඒක නාස්ති කළා. | Your partner was already winning. Playing over them wasted a high card. |
-| `TRUMPED_PARTNER` | Partner දිනන අතකට හුරුවෙන් ගහන්න ඕනේ නෑ. | No need to trump a trick your partner is winning. |
+| `TRUMPED_PARTNER` | Partner දිනන අතකට තුරුම්පුවෙන් ගහන්න ඕනේ නෑ. | No need to trump a trick your partner is winning. |
 | `WASTED_HIGH_CARD` | {card} එකෙන් මේ අත දිනන්න බැරි වුණා. පොඩි කාඩ් එකක් දැම්මා නම් හොඳයි. | {card} couldn't win this trick. A low card would have been better. |
-| `UNNECESSARY_TRUMP` | මේ අත දිනන්න හුරුවක් ඕනේ වුණේ නෑ. | You didn't need a trump to win this trick. |
-| `LED_INTO_RUFF` | විරුද්ධ කණ්ඩායමේ කෙනෙක් ළඟ {suit} නෑ. ඒ නිසා එයා හුරුවෙන් ගහයි. | An opponent has no {suit}, so they can trump it. |
+| `UNNECESSARY_TRUMP` | මේ අත දිනන්න තුරුම්පුවක් ඕනේ වුණේ නෑ. | You didn't need a trump to win this trick. |
+| `LED_INTO_RUFF` | විරුද්ධ කණ්ඩායමේ කෙනෙක් ළඟ {suit} නෑ. ඒ නිසා එයා තුරුම්පුවෙන් ගහයි. | An opponent has no {suit}, so they can trump it. |
 | `THREW_MASTER` | {card} පස්සේ අතක් දිනන්න තිබ්බ කාඩ් එකක්. ඒක විසි කළා. | {card} could have won a later trick. You threw it away. |
 | `OVERPAID_WIN` | {card} එකෙන් දිනුවා, ඒත් {best} එකෙනුත් දිනන්න තිබ්බා. | You won with {card}, but {best} would also have won. |
 
@@ -351,10 +351,10 @@ Lessons unlock in order, with a setting to "unlock all".
 |---|---|---|---|---|
 | 1 | කාඩ් හඳුනාගනිමු | The 32 cards, the 4 suits and rank order | `cardPick`: "tap the highest card" ×4 | ලොකුම කාඩ් එක මොකක්ද? (K♠, A♠, 10♠, J♠) → A♠ |
 | 2 | පාට අනුගමනය | Follow-suit rule | Scripted trick: the human must follow suit | මුලින් ♥ දාලා. ඔයා ළඟ ♥9 සහ ♠A තියෙනවා. දාන්න ඕනේ මොකක්ද? → ♥9 |
-| 3 | අතක් දිනන හැටි | Highest card of the led suit wins (no trumps involved) | Play 2 scripted tricks and predict each winner | ♦10, ♦K, ♣A, ♦7 (හුරුව ♠). දිනන්නේ? → ♦K |
-| 4 | හුරුව | A trump beats any card of another suit | The human ruffs when void | හුරුව ♥. ♠A, ♥7, ♠K, ♠Q. දිනන්නේ? → ♥7 |
-| 5 | හුරුව තෝරන හැටි | Choose trumps from 4 cards | 3 `chooseTrump` exercises with feedback | ♠A ♠J ♥9 ♦7 → හොඳම හුරුව? → ♠ |
-| 6 | ලකුණු | 1 / 2 / 3 points, ties and the bonus | An animated scoreboard example | හුරුව තේරූ කණ්ඩායම අත් 6ක් දිනුවා. ලකුණු? → 1 |
+| 3 | අතක් දිනන හැටි | Highest card of the led suit wins (no trumps involved) | Play 2 scripted tricks and predict each winner | ♦10, ♦K, ♣A, ♦7 (තුරුම්පු ♠). දිනන්නේ? → ♦K |
+| 4 | තුරුම්පු | A trump beats any card of another suit | The human ruffs when void | තුරුම්පු ♥. ♠A, ♥7, ♠K, ♠Q. දිනන්නේ? → ♥7 |
+| 5 | තුරුම්පු තෝරන හැටි | Choose trumps from 4 cards | 3 `chooseTrump` exercises with feedback | ♠A ♠J ♥9 ♦7 → හොඳම තුරුම්පුව? → ♠ |
+| 6 | ලකුණු | 1 / 2 / 3 points, ties and the bonus | An animated scoreboard example | තුරුම්පු තේරූ කණ්ඩායම අත් 6ක් දිනුවා. ලකුණු? → 1 |
 | 7 | Partner එක්ක සෙල්ලම | Don't beat your partner; lead to your partner's void | Scripted tricks | Partner ♣A දැම්මා. ඔයා ළඟ ♣K සහ ♣8. දාන්න? → ♣8 |
 | 8 | කාඩ් මතක තියාගැනීම | Masters, voids, counting trumps | Card-tracker walkthrough | ♠A සහ ♠K වැටිලා. ඔයා ළඟ ♠Q. දැන් ලොකුම ♠ මොකක්ද? → ♠Q |
 
@@ -388,7 +388,7 @@ Every lesson ends with "ඊළඟ පාඩම" (next lesson) and "පුහු�
 ```
 ┌───────────────────────────────────┐
 │ අපි ●●●○○ 3   |  ඔවුන් ●○○○○ 1    │  scores as tokens (target 10)
-│ හුරුව: ♠ ඉස්කෝප්පු   අත්: 2 – 1    │  trump + tricks this round, tie bonus badge
+│ තුරුම්පු: ♠ ඉස්කෝප්ප   අත්: 2 – 1  │  trump + tricks this round, tie bonus badge
 ├───────────────────────────────────┤
 │              [Partner]            │  name, card backs, dealer chip (D)
 │                                   │
@@ -427,7 +427,7 @@ Partner (seat 2): **අමල්** · Right (seat 1): **කසුන්** · Lef
 ### 8.6 Round result messages
 | Case | සිංහල | English |
 |---|---|---|
-| Trump team wins | හුරුව තේරූ කණ්ඩායම දිනුවා. ලකුණු {n} | The trump team won: {n} point(s) |
+| Trump team wins | තුරුම්පු තේරූ කණ්ඩායම දිනුවා. ලකුණු {n} | The trump team won: {n} point(s) |
 | Defenders win | විරුද්ධ කණ්ඩායම දිනුවා. ලකුණු {n} | The defending team won: {n} points |
 | කැපෝති | කැපෝති! අත් 8ම දිනුවා. ලකුණු {n} | Kapothi! All 8 tricks: {n} points |
 | Tie | 4–4 සමයි. ඊළඟ වටය දිනන කණ්ඩායමට අමතර ලකුණක්. | 4–4 tie. The next round's winner gets 1 extra point. |
@@ -439,7 +439,7 @@ Partner (seat 2): **අමල්** · Right (seat 1): **කසුන්** · Lef
 
 ### 9.1 i18n
 - `src/content/i18n/si.json` (default) and `en.json`, plus a `t(key, params)` helper with `{placeholder}` support.
-- Suit names and card names inside sentences are inserted via params, so `{suit}` → "ඉස්කෝප්පු" or "Spades".
+- Suit names and card names inside sentences are inserted via params, so `{suit}` → "ඉස්කෝප්ප" or "Spades".
 - The language toggle is saved in settings and switches instantly.
 - Font: Noto Sans Sinhala (self-hosted via `@fontsource`), with a system Latin font for English.
   Line height ≥ 1.5, because Sinhala glyphs are tall.
@@ -447,15 +447,15 @@ Partner (seat 2): **අමල්** · Right (seat 1): **කසුන්** · Lef
 ### 9.2 Glossary (use these terms consistently)
 | English | සිංහල (UI term) | Note |
 |---|---|---|
-| Spades ♠ | ඉස්කෝප්පු | |
-| Hearts ♥ | හාත | |
-| Diamonds ♦ | දියමන්ති | |
-| Clubs ♣ | කලාවර | |
-| Ace | ආසය (A) | |
+| Spades ♠ | ඉස්කෝප්ප | |
+| Hearts ♥ | හාරත | |
+| Diamonds ♦ | රුවිත | |
+| Clubs ♣ | කලාබර | |
+| Ace | ආසියා (A) | |
 | King | රජා (K) | |
 | Queen | රැජින (Q) | |
 | Jack | ජැක් (J) | |
-| Trumps | හුරුව | "හුරුවෙන් ගහනවා" = to trump |
+| Trumps | තුරුම්පු | "තුරුම්පුවෙන් ගහනවා" = to trump |
 | Trick | අත | "අත් 5ක්" = 5 tricks. **Don't use අත for a player's hand of cards**; say "ඔයාගේ කාඩ්" |
 | All 8 tricks | කැපෝති | |
 | Suit | පාට | |
