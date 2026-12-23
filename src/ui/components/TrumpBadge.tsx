@@ -1,5 +1,5 @@
 // Trump suit, tricks this round and the tie-bonus badge (SPEC §8.2):
-// හුරුව: ♠ ඉස්කෝප්පු   අත්: 2 – 1
+// තුරුම්පු: ♠ ඉස්කෝප්ප   අත්: 2 – 1
 import type { Suit } from '../../engine/types';
 import { useSettingsStore } from '../../store/settingsStore';
 import { SUIT_KEY, SUIT_SYMBOL, suitColorClass } from '../suits';

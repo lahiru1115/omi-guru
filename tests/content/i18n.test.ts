@@ -46,8 +46,8 @@ describe('translate', () => {
 
 describe('interpolate', () => {
   it('fills in {placeholder} params, including numbers', () => {
-    expect(interpolate('{suit} තෝරන්න: {count}ක්', { suit: 'ඉස්කෝප්පු', count: 3 })).toBe(
-      'ඉස්කෝප්පු තෝරන්න: 3ක්',
+    expect(interpolate('{suit} තෝරන්න: {count}ක්', { suit: 'ඉස්කෝප්ප', count: 3 })).toBe(
+      'ඉස්කෝප්ප තෝරන්න: 3ක්',
     );
   });
 

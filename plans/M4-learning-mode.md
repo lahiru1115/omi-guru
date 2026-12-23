@@ -62,7 +62,7 @@ Branch `feature/m4-learning-mode` (checked out). First step: copy this plan to `
 - `components/HintButton.tsx` + a practice toolbar row in `GameTable`: 💡 Hint, ↶ Undo (disabled when stack empty
   or `allowUndo` off), 👁 Show all, 📋 Tracker. 44 px targets, labels from i18n.
 - `components/CardTracker.tsx`: drawer (bottom sheet portrait, right panel ≥ landscape breakpoint): 4×8 grid,
-  played cards greyed, master ★ via `buildTracker(view,'full')` + `masterOf`, "හුරු ඉතුරු: n" via
+  played cards greyed, master ★ via `buildTracker(view,'full')` + `masterOf`, "තුරුම්පු ඉතුරු: n" via
   `trumpsRemaining` — built only from the human's `PlayerView`. Reused by lesson 8.
 - `TrickArea.tsx`: root becomes a `div`; the "play here" tap stays a button; in practice each bot card is its own
   button → `showBotReason` (avoids nested buttons). Works for the held (finished) trick too.
@@ -103,7 +103,7 @@ Branch `feature/m4-learning-mode` (checked out). First step: copy this plan to `
 - Styles `src/ui/styles/lesson.css`; 375×667 and 1366×768.
 
 ## 4. The 8 lessons (`src/content/lessons/lesson1.ts` … `lesson8.ts`, `index.ts` exports the ordered list)
-Text keys `lesson<N>.*` in **si.json + en.json**: simple, friendly Sinhala with SPEC §9.2 terms (හුරුව, අත, පාට,
+Text keys `lesson<N>.*` in **si.json + en.json**: simple, friendly Sinhala with SPEC §9.2 terms (තුරුම්පු, අත, පාට,
 කැපෝති, බෙදන්නා, partner, කණ්ඩායම, ලකුණු, වටය, මුලින් දානවා; "ඔයාගේ කාඩ්", never අත for a hand), English
 words where people use them. Each: 3–6 explain steps, interactive steps, quizBreak, 3 quiz questions with
 explanations (the SPEC table example is one of them).
@@ -111,8 +111,8 @@ explanations (the SPEC table example is one of them).
 2. පාට අනුගමනය — preset, dealer 0 so seat 1 leads ♥; human (last) must follow; `accept` = ♥ cards; retry explains why.
 3. අතක් දිනන හැටි — 2 scripted tricks (no trumps played); after each, `cardPick` on the trick's 4 cards to predict
    the winner.
-4. හුරුව — preset with trump; human is void in the led suit and ruffs (`accept` = trumps).
-5. හුරුව තෝරන හැටි — 3 `chooseTrump` steps each with its own 4-card preset; `expected` = `getTrumpHint` suit (test
+4. තුරුම්පු — preset with trump; human is void in the led suit and ruffs (`accept` = trumps).
+5. තුරුම්පු තෝරන හැටි — 3 `chooseTrump` steps each with its own 4-card preset; `expected` = `getTrumpHint` suit (test
    checks this); wrong pick shows the hint and score bars.
 6. ලකුණු — explain steps with `scoreExample`s: trump team 6 → {trumpWin}, defenders 5 → {defWin}, 8 → කැපෝති
    {kapothi}, 4–4 tie + bonus next round.
