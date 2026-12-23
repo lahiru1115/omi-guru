@@ -250,11 +250,17 @@
   font-weight: 700;
 }
 
-/* The felt: partner on top, opponents left and right, trick in the middle */
+/* The felt: partner on top, opponents left and right, trick in the middle.
+   The side columns share the spare width equally, so a dealer chip or a longer name on one side
+   doesn't push the trick circle off centre. */
 .table__felt {
+  --trick-size: calc(var(--trick-card-w) * 3.6);
   grid-area: felt;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(min-content, 1fr) minmax(0, var(--trick-size)) minmax(
+      min-content,
+      1fr
+    );
   grid-template-rows: auto minmax(0, 1fr);
   grid-template-areas:
     '. top .'
@@ -283,11 +289,13 @@
 .seat--left {
   grid-area: left;
   align-self: center;
+  justify-self: start;
 }
 
 .seat--right {
   grid-area: right;
   align-self: center;
+  justify-self: end;
 }
 
 .seat--active {
@@ -305,7 +313,22 @@
   white-space: nowrap;
 }
 
+.seat__name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Phones: a long bot name is cut short instead of squeezing the trick circle. */
+@media (orientation: portrait) {
+  .seat--left .seat__label,
+  .seat--right .seat__label {
+    max-width: 5rem;
+  }
+}
+
 .seat__dealer {
+  flex: none;
   display: inline-grid;
   place-items: center;
   width: 20px;
@@ -365,6 +388,9 @@
   grid-area: centre;
   position: relative;
   display: grid;
+  /* Explicit tracks: with an auto column, Safari sizes it from the circle's height (aspect-ratio +
+     max-height), which makes it wider than the table and moves the circle to the right. */
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
   min-height: 0;
 }
@@ -374,7 +400,7 @@
   --collect-x: 0px;
   --collect-y: 0px;
   position: relative;
-  width: min(100%, calc(var(--trick-card-w) * 3.6));
+  width: min(100%, var(--trick-size));
   aspect-ratio: 1;
   max-height: 100%;
   padding: 0;
