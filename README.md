@@ -2,7 +2,7 @@
 
 A web game that teaches **Omi (ඕමි)**, the Sri Lankan card game. It has a Learning mode, with lessons and practice alongside a coach, and a Real game mode against computer players. The UI is in Sinhala by default, and you can switch it to English.
 
-It's a Progressive Web App (PWA) and runs entirely in the browser: no backend and no login.
+It's a Progressive Web App (PWA) and runs entirely in the browser: no backend and no login. The live site counts anonymous page views with Vercel Web Analytics.
 
 - **iPhone:** open it in Safari → Share → **Add to Home Screen**. It opens full-screen and works offline.
 - **Windows:** open it in Edge or Chrome and click **Install app**, or just use it in the browser.
