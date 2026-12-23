@@ -1,4 +1,4 @@
-// Lesson 4: හුරුව (SPEC §6.2). A trump beats any card of another suit.
+// Lesson 4: තුරුම්පු (SPEC §6.2). A trump beats any card of another suit.
 // Trick 1: ♠ is led, the human has no ♠ and trumps (♥) to win. Trick 2: the human leads a trump
 // and everyone must follow with trumps.
 import { botPlay } from './presets';
